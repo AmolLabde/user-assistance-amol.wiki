@@ -13,5 +13,4 @@
 3. Tap on " + "
 4. Enter the price of the sandwich
 5. Tap on " = " to get the sum
-### This is the money to be paid.
-********
+> This is the money to be paid.
