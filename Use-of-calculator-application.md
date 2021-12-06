@@ -1,4 +1,9 @@
-# Using a calculator application for simple calculation.
+# **_Using a calculator application for simple calculation_**
+
+
+***
+
+
 ## Open the calculator application
 1. Tap on the calculator application's icon to open the application
 
@@ -9,3 +14,4 @@
 4. Enter the price of the sandwich
 5. Tap on " = " to get the sum
 ### This is the money to be paid.
+********
